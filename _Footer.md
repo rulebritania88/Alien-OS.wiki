@@ -1,0 +1,1 @@
+**This is just a basic python based os, obviously this cant be booted as an actual OS, i am currently working on a version that is written in C that will be booted into!**
